@@ -1,6 +1,6 @@
 # 📊 Analyse des ventes – Pipeline ETL avec Talend et MySQL
 
-Projet personnel autour de **l'intégration et du traitement des données** : des fichiers Excel de ventes sont chargés dans une base **MySQL** via un flux **ETL Talend Open Studio**, puis exploités en **SQL** pour analyser la performance commerciale.
+Projet  autour de **l'intégration et du traitement des données** : des fichiers Excel de ventes sont chargés dans une base **MySQL** via un flux **ETL Talend Open Studio**, puis exploités en **SQL** pour analyser la performance commerciale.
 
 ---
 
@@ -132,4 +132,7 @@ Taux de marge           = profit / CA × 100
 
 ## 👤 Auteur
 
-Projet personnel réalisé dans le cadre d'un travail d'apprentissage sur l'intégration et l'analyse de données.
+**AYENA Mahougnon** — Data Analyst / Data Scientist
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahougnon-ayena/)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/UlrichAyena)
